@@ -39,7 +39,7 @@ Pada umumnya Log Management terdiri dari 3 bagian, yaitu :
 Jika Security Analyst sudah mengetahui sebuah pattern atau statistik beberapa event dalam waktu tertentu. Tentunya hal itu akan menjadikan sebuah informasi yang lebih jauh dalam analisa. Sebagai contoh ketika sebuah web server diserang dengan menggunakan teknik scanning web, Sqli tester dll. Maka access log dalam web server tersebut akan bisa digunakan sebagai informasi warning ( alert ) jika ada kemungkinan penyerang berhasil masuk kedalam sistem. 
 
 # Use Case Development
-Cukup banyak use case yang secara umum digunakan untuk keperluan Security. Tentunya use case ini akan melibatkan banyak source data dalam implementasinya. Untuk itu lebih banyak data yang tercollect ( normalize log ). Akan menghasilkan use case yang lebih baik. Tentunya noise akan meminimalisir False Positive dalam sebuah Alert sistem.
+Cukup banyak use case yang secara umum digunakan untuk keperluan Security. Tentunya use case ini akan melibatkan banyak source data dalam implementasinya. Untuk itu lebih banyak data yang tercollect ( normalize log ). Akan menghasilkan use case yang lebih baik. Tentunya akan meminimalisir noise False Positive dalam sebuah Alert sistem.
 
 Sebagai contoh beberapa kategori use case common pada Security : 
 1. Authentication Activities
