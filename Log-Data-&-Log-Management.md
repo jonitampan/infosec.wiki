@@ -2,7 +2,7 @@
 
 `Log data is the intrinsic meaning that a log message has. Or put another way, log data is the information pulled out of a log message to tell you why the log message generated. `
 
-Sebuah contoh, pada sebuah web server akan selalu dikunjungi dan mengakses resources (gambar, file, dll.). Jika user mengakses halaman tersebut, web server akan menulis log kedalam sistem nya. Salah satunya source IP Address dari user yang telah mengunjungi halaman tersebut.
+Sebuah contoh, pada sebuah web server yang dikunjungi oleh user, user akan otomatis mengakses resources didalamnya (web pages, gambar, file, dll.). Jika user mengakses halaman tersebut, web server akan menulis log kedalam sistem nya. Salah satunya source IP Address dari user yang telah mengunjungi halaman tersebut.
 
 Idealnya, untuk sebuah log data harus bisa kurang lebih menjelaskan 5W1H. Namun untuk detail ( how,why ) sangat jarang ditulis dan dimasukan kedalam log. Hal ini mungkin akan kita temui untuk jenis log Debug. Atau yang jenis log yang lain dengan level verbose yang tinggi dan itu akan memberikan banyak informasi.
 
@@ -26,5 +26,5 @@ Log Management umumnya meliputi:
 * Log analysis (in real-time and in bulk after storage) : Analisis log (secara real-time dan dalam jumlah massal setelah penyimpanan)
 * Log search and reporting : Pencarian dan pelaporan log. Hal ini digunakan untuk first level sampai ke level Manajemen dalam bentuk reporting.
 
-
-
+# Mengapa menggunakan Log Management?
+Pendapat saya, menggunakan Log management sangatlah memudahkan dalam pencarian log. Sebagai contoh, jika engineer diminta untuk mencari access log di sebuah sistem yang terdiri dari 100 Server. Apakah engineer akan masuk dan mengecek satu per satu server untuk dapat menemukan log yang dimaksud? Hal ini akan sangat merepotkan dan memakan waktu yang lama. Selebihnya bisa digunakan untuk kebutuhan yang lainnya. 
