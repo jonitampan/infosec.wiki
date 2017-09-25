@@ -58,5 +58,8 @@ Untuk penggunaan lebih jauhnya, Log Management berfungsi sebagai salah satu data
 Terimakasih, semoga bermanfaat.
 
 # Tautan Bacaan
-1. [https://www.sans.org/reading-room/whitepapers/detection/effective-case-modeling-security-information-event-management-33319](https://www.sans.org/reading-room/whitepapers/detection/effective-case-modeling-security-information-event-management-33319)
-2. Top 10 Use Cases SIEM : [https://www.logpoint.com/da/about-us/blog/302-top-10-use-cases-for-siem](https://www.logpoint.com/da/about-us/blog/302-top-10-use-cases-for-siem)
+1. Log Management : [https://en.wikipedia.org/wiki/Log_management](https://en.wikipedia.org/wiki/Log_management)
+2. Best Log Management Tools: 51 Useful Tools for Log Management, Monitoring, Analytics, and More : [https://stackify.com/best-log-management-tools/](https://stackify.com/best-log-management-tools/)
+3. Effective Use Case Modeling for Security
+Information & Event Management : [https://www.sans.org/reading-room/whitepapers/detection/effective-case-modeling-security-information-event-management-33319](https://www.sans.org/reading-room/whitepapers/detection/effective-case-modeling-security-information-event-management-33319)
+4. Top 10 Use Cases SIEM : [https://www.logpoint.com/da/about-us/blog/302-top-10-use-cases-for-siem](https://www.logpoint.com/da/about-us/blog/302-top-10-use-cases-for-siem)
