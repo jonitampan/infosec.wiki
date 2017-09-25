@@ -34,3 +34,25 @@ Pada umumnya Log Management terdiri dari 3 bagian, yaitu :
 * Collector / Forwarder : Berfungsi sebagai data source input. Ada 2 macam input disini, ada active dan passive. Untuk passive itu sendiri biasanya digunakan untuk TCP / UDP data input. Listen port dan menerima data dari berbagai sumber. Input data secara Active bisa dengan cara dipush oleh agent ke storage log management.
 * Storage : Berfungsi sebagai tempat dimana log tersebut diidentifikasi sebagai log apa, dilakukan proses indexing agar cepat dalam pencarian sebuah data.
 * Search Engine : Sebagai tempat dimana para pengguna log management mencari data / informasi yang dimaksud dan memfilter sesuai dengan kebutuhan nya. 
+
+# Analisa Lanjutan ( Security )
+Jika Security Analyst sudah mengetahui sebuah pattern atau statistik beberapa event dalam waktu tertentu. Tentunya hal itu akan menjadikan sebuah informasi yang lebih jauh dalam analisa. Sebagai contoh ketika sebuah web server diserang dengan menggunakan teknik scanning web, Sqli tester dll. Maka access log dalam web server tersebut akan bisa digunakan sebagai informasi warning ( alert ) jika ada kemungkinan penyerang berhasil masuk kedalam sistem. 
+
+# Use Case Development
+Cukup banyak use case yang secara umum digunakan untuk keperluan Security. Tentunya use case ini akan melibatkan banyak source data dalam implementasinya. Untuk itu lebih banyak data yang tercollect ( normalize log ). Akan menghasilkan use case yang lebih baik. Tentunya noise akan meminimalisir False Positive dalam sebuah Alert sistem.
+
+Sebagai contoh beberapa kategori use case common pada Security : 
+1. Authentication Activities
+2. Shared Accounts
+3. Session Activities
+4. Connections Details
+5. Abnormal Administrative Behavior
+6. Information Theft 
+7. Vulnerability Scanning and Correlation
+8. Statistical Analysis
+9. Intrusion Detection and Infections
+10. System Change Activities 
+
+Untuk penggunaan lebih jauhnya, Log Management berfungsi sebagai salah satu data source pada SIEM ( Security Information and Event Management ).
+
+Terimakasih, semoga bermanfaat.
