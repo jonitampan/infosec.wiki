@@ -56,3 +56,7 @@ Sebagai contoh beberapa kategori use case common pada Security :
 Untuk penggunaan lebih jauhnya, Log Management berfungsi sebagai salah satu data source pada SIEM ( Security Information and Event Management ).
 
 Terimakasih, semoga bermanfaat.
+
+# Tautan Bacaan
+1. [https://www.sans.org/reading-room/whitepapers/detection/effective-case-modeling-security-information-event-management-33319](https://www.sans.org/reading-room/whitepapers/detection/effective-case-modeling-security-information-event-management-33319)
+2. Top 10 Use Cases SIEM : [https://www.logpoint.com/da/about-us/blog/302-top-10-use-cases-for-siem](https://www.logpoint.com/da/about-us/blog/302-top-10-use-cases-for-siem)
