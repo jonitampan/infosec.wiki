@@ -1,5 +1,3 @@
-Sebelumnya saya mencoba untuk memberikan ide apa itu CDEF Automation. Mungkin pertama kali saya akan coba bahas apa itu Log Data & Log Management.
-
 What Is Log Data?
 
 `Log data is the intrinsic meaning that a log message has. Or put another way, log data is the information pulled out of a log message to tell you why the log message generated. `
