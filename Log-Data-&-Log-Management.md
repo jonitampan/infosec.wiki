@@ -11,11 +11,11 @@ Untuk isi dasar log itu sendiri biasanya mengandung :
 * Sumber.
 * Data.
 
-# Log berguna sebagai:
+# Penggunaan Log
 Log dapat memberi tahu anda banyak hal tentang apa yang terjadi pada jaringan dan sistem operasi Anda. Dari informasi kinerja sistem/perangkat, sampai deteksi kesalahan & Intrusion Detection. Log bisa juga menjadi sumber informasi "forensik" yang bagus untuk menentukan "apa yang terjadi" setelah sebuah kejadian / incident .
 Dan log dapat digunakan sebagai bahan audit trail untuk tujuan audit.
 
-#Log Management 
+# Log Management 
 adalah sebuah tempat/tools yang bertugas untuk menangani sejumlah besar pesan log yang dihasilkan komputer (juga dikenal sebagai audit records, audit trails, event-log, access log, system log dll.). 
 Log Management umumnya meliputi:
 
