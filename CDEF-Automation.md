@@ -1,1 +1,0 @@
-Masih nulis Log management dulu om.
