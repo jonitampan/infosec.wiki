@@ -4,7 +4,7 @@ What Is Log Data?
 
 Sebuah contoh, pada sebuah web server akan selalu dikunjungi dan mengakses resources (gambar, file, dll.). Jika user mengakses halaman tersebut, web server akan menulis log kedalam sistem nya. Salah satunya source IP Address dari user yang telah mengunjungi halaman tersebut.
 
-Idealnya, untuk sebuah log data harus bisa kurang menjelaskan 5W1H. Namun untuk detail Bagaimana ( how ) sangat jarang ditulis dan dimasukan kedalam log. Hal ini mungkin akan kita temui untuk jenis log Debugging. Atau yang jenis log yang lain dengan level verbose yang benar sangat memberikan banyak informasi.
+Idealnya, untuk sebuah log data harus bisa kurang lebih menjelaskan 5W1H. Namun untuk detail Bagaimana ( how ) sangat jarang ditulis dan dimasukan kedalam log. Hal ini mungkin akan kita temui untuk jenis log Debugging. Atau yang jenis log yang lain dengan level verbose yang benar sangat memberikan banyak informasi.
 
 Untuk isi dasar log itu sendiri biasanya mengandung : 
 * Waktu.
