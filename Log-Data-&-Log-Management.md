@@ -27,4 +27,10 @@ Log Management umumnya meliputi:
 * Log search and reporting : Pencarian dan pelaporan log. Hal ini digunakan untuk first level sampai ke level Manajemen dalam bentuk reporting.
 
 # Mengapa menggunakan Log Management?
-Pendapat saya, menggunakan Log management sangatlah memudahkan dalam pencarian log. Sebagai contoh, jika engineer diminta untuk mencari access log di sebuah sistem yang terdiri dari 100 Server. Apakah engineer akan masuk dan mengecek satu per satu server untuk dapat menemukan log yang dimaksud? Hal ini akan sangat merepotkan dan memakan waktu yang lama. Selebihnya bisa digunakan untuk kebutuhan yang lainnya. 
+Pendapat saya menggunakan Log management sangatlah memudahkan dalam pencarian log. Sebagai contoh, jika engineer diminta untuk mencari access log di sebuah sistem yang terdiri dari 100 Server. Apakah engineer akan masuk dan mengecek satu per satu server untuk dapat menemukan log yang dimaksud? Hal ini akan sangat merepotkan dan memakan waktu yang lama. Selebihnya bisa digunakan untuk kebutuhan yang lainnya. 
+
+# Arsitektur Log Management
+Pada umumnya Log Management terdiri dari 3 bagian, yaitu :
+* Collector / Forwarder : Berfungsi sebagai data source input. Ada 2 macam input disini, ada active dan passive. Untuk passive itu sendiri biasanya digunakan untuk TCP / UDP data input. Listen port dan menerima data dari berbagai sumber. Input data secara Active bisa dengan cara dipush oleh agent ke storage log management.
+* Storage : Berfungsi sebagai tempat dimana log tersebut diidentifikasi sebagai log apa, dilakukan proses indexing agar cepat dalam pencarian sebuah data.
+* Search Engine : Sebagai tempat dimana para pengguna log management mencari data / informasi yang dimaksud dan memfilter sesuai dengan kebutuhan nya. 
