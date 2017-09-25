@@ -11,7 +11,7 @@ Untuk isi dasar log itu sendiri biasanya mengandung :
 * Sumber.
 * Data.
 
-Log Management adalah sebuah tempat/tools yang bertugas untuk menangani sejumlah besar pesan log yang dihasilkan komputer (juga dikenal sebagai catatan audit, jalur audit, event-log, dll.). 
+Log Management adalah sebuah tempat/tools yang bertugas untuk menangani sejumlah besar pesan log yang dihasilkan komputer (juga dikenal sebagai audit records, audit trails, event-log, access log, system log dll.). 
 Log Management umumnya meliputi:
 
 * Log collection : Himpunan berbagai macam pesan log.
@@ -20,3 +20,5 @@ Log Management umumnya meliputi:
 * Log rotation : Rotasi Log. Dengan mengunakan Log management, engineer tidak perlu bersusah payah untuk merotasi log nya perhari. Walaupun untuk keperluan tertentu ( file integrity ) engineer memang memerlukan log yang berada pada local storage.
 * Log analysis (in real-time and in bulk after storage) : Analisis log (secara real-time dan dalam jumlah massal setelah penyimpanan)
 * Log search and reporting : Pencarian dan pelaporan log. Hal ini digunakan untuk first level sampai ke level Manajemen dalam bentuk reporting.
+
+
