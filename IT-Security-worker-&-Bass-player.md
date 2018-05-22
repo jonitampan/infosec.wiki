@@ -28,6 +28,6 @@ Jika anda masuk karena terpaksa?
 Anda sebaik mungkin untuk dalam keadaan yang aman. Mengalir layaknya kayu yang terseret di aliran sungai. Jika bertemu di arus yang cukup kencang, sebaiknya anda ikut kencang. Jika arusnya biasa biasa saja, usahakan tetap self study untuk self improvement.
 
 Terimakasih, mudah-mudahan bermanfaat. 
-Salam kenal dari pujangga ( Arjuna mencari bahagia ).
+Salam kenal dari pujangga ( Arjuna mencari senja )
 ### Daftar Pustaka :
 (https://id.wikipedia.org/wiki/Keamanan_komputer )
