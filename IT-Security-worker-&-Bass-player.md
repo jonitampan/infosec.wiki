@@ -3,7 +3,7 @@ Langsung saja tanpa basa-basi, kenapa saya kali ini menulis tentang ini. Karena 
 
 ## Prasyarat
 Menurut saya berbagai prasyarat yang sangat dibutuhkan dalam memulai belajar dalam bidang ini adalah:
-1. Niat
+1. > Niat
 Niatnya apa? Untuk apa? Mengapa mau berkecimpung di bidang ini? Karena keterpaksaankah? Atau memang tertarik karena knowledgenya, scope yang cukup lebar dan minim ketersedian resources. Sebisa mungkin hindari karena keterpaksaan, kecuali keterpaksaan karena anda memang di pindah ke pekerjaan dibidang ini.
 2. Passion
 Dibidang ini sangat dibutuhkan sebuah passion yang cukup tinggi. Karena dengan passion ini lah layaknya seorang bassist yang ingin membetot bass nya 2 jam dalam sehari. Bangun tidur latihan. Ketika istirahat bekerja, ngulik not untuk aransemen beat. Ketika sudah pulang kerja masih latihan. Mau tidur pun masih latihan. Bahkan bass nya menjadi teman tidurnya. 
