@@ -1,4 +1,3 @@
-# IT Security worker & Bass player
 Apa itu IT Security, singkatnya IT Security atau juga disebut cybersecurity adalah keamanan informasi yang diaplikasikan kepada komputer dan jaringannya.
 Langsung saja tanpa basa-basi, kenapa saya kali ini menulis tentang ini. Karena banyak yang bertanya apa yang harus diperlukan untuk menjadi seorang yang ingin bekerja di bidang IT Security. Saya menulis ini tanpa paksaan dari manapun. Hanya mencoba menuliskan apa yang ada di pikiran saya dan mungkin bisa berbagi pengalaman saya.
 
