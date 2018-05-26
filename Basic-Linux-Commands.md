@@ -1,4 +1,4 @@
-## # SYSTEM
+## SYSTEM
 uname -a =>Displaylinux system information
 uname -r =>Display kernel release information
 uptime =>Show how long the system has been running + load
