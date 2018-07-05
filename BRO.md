@@ -6,8 +6,8 @@ What isthe Bro IDS?
 * A network Monitoring Platform
   Commonly used as a power anomaly and intrusion detection system (IDS)
 * A modular software stack: three components
-  Packet processing layer
-  Event Engine
-  A policy script interpreter
+1.   Packet processing layer
+2.   Event Engine
+3.   A policy script interpreter
 
 and continue..
