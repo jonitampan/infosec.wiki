@@ -2,4 +2,12 @@ Bro is an open-source, Unix-based Network Intrusion Detection System (NIDS) that
 Bro was developed by Vern Paxson in the Network Research Group at Lawrence Berkley National Lab, and by the International Computer Science Institute.
 Bro == Big Brother (“watching and taking care of you” and all your actions).
 
-and continue.....
+What isthe Bro IDS?
+* A network Monitoring Platform
+  Commonly used as a power anomaly and intrusion detection system (IDS)
+* A modular software stack: three components
+  Packet processing layer
+  Event Engine
+  A policy script interpreter
+
+and continue..
