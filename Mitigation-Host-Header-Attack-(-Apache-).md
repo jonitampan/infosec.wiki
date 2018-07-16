@@ -3,7 +3,7 @@
 
 2. Config you virtual host
 
-`<VirtualHost *:80>`
+`<VirtualHost dummy.com:80>`
 
         DocumentRoot /var/www/html
 
